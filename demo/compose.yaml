@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: 'postgres:latest'
+    environment:
+      - 'POSTGRES_DB=poderinutil'
+      - 'POSTGRES_PASSWORD=poderinutil'
+      - 'POSTGRES_USER=poderinutil'
+    ports:
+      - '5432:5432'

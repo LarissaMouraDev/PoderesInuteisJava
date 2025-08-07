@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th = "http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Poderes mais inuteis</title>
+</head>
+<body>
+<h1>Poderes mais Inúteis do Mundo </h1>
+<ul>
+  <li th:each = "poder : ${poderes}">
+    <strong th:text = "${poder.nome}"></strong>:
+    <span th:text = "${poder.descricao}"></span>
+      <span th:text = "${poder.nivelInutilidade}"></span>
+
+  </li>
+</ul>
+</body>
+</html>
